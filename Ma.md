@@ -22,4 +22,12 @@ http://www.sciencedirect.com/science/article/pii/S1045926X98901112
 
 Immersive virtual environments (VEs) have potential in many application areas, but many complex VE systems exhibit usability and interaction problems. This is partly due to a lack of consideration or understanding of 3D interaction tasks and techniques. This paper proposes the systematic study of the design, evaluation, and application of VE interaction techniques. In this methodology, design and evaluation are based on a formal task analysis and categorization of techniques, using multiple performance measures. As a direct consequence of our use of this methodology, we also present a variety of novel designs and evaluation results with respect to interaction techniques for three common VE tasks.
 
-#
+# Egocentric Object Manipulation in Virtual Environments: Empirical Evaluation of Interaction Techniques
+
+http://onlinelibrary.wiley.com/doi/10.1111/1467-8659.00252/full
+
+## https://pdfs.semanticscholar.org/7752/c5dde691d5f258d2ab23464d68e02988ac3f.pdf (P)
+
+The acceptance of virtual environment (VE) technology requires scrupulous optimization of the most basic interactions in order to maximize user performance and provide efficient and enjoyable virtual interfaces. Motivated by insufficient understanding of the human factors design implications of interaction techniques and tools for virtual interfaces, this paper presents results of a formal study that compared two basic interaction metaphors for egocentric direct manipulation in VEs, virtual hand and virtual pointer, in object selection and positioning experiments. The goals of the study were to explore immersive direct manipulation interfaces, compare performance characteristics of interaction techniques based on the metaphors of interest, understand their relative strengths and weaknesses, and derive design guidelines for practical development of VE applications.
+
+# 
